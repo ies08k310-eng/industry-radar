@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-07T17:53:45+08:00",
-  "generated_label": "2026-12-07 17:53",
+  "generated_at": "2026-12-08T19:53:55+08:00",
+  "generated_label": "2026-12-08 19:53",
   "window_days": 15,
-  "default_date": "2026-12-07",
+  "default_date": "2026-12-08",
   "rolling_summary": {
     "headline": "最近 15 天趋势总结：事件驱动拓客 仍是企查查最优先跟进方向",
-    "overview": "最近 15 天共识别 71 条高相关信号。当前最值得优先投入的是把 事件驱动拓客 落到企查查 APP 的高频提醒和企查查 Web 的标准工作台。",
+    "overview": "最近 15 天共识别 70 条高相关信号。当前最值得优先投入的是把 事件驱动拓客 落到企查查 APP 的高频提醒和企查查 Web 的标准工作台。",
     "key_points": [
       "近 15 天内，事件驱动拓客 是最密集出现的主题。",
-      "竞品/对标产品信号 4 条，客户需求/政策信号 23 条，事件机会 44 条。",
+      "竞品/对标产品信号 3 条，客户需求/政策信号 23 条，事件机会 44 条。",
       "建议把移动端聚焦提醒与跟进，把 Web 端聚焦工作台、筛选和批量导出。"
     ],
     "counts": {
-      "all": 71,
-      "competitor": 4,
+      "all": 70,
+      "competitor": 3,
       "demand": 23,
       "opportunity": 44
     },
@@ -39,7 +39,7 @@
       },
       {
         "theme": "供应链与采购风险",
-        "signal_count": 35,
+        "signal_count": 32,
         "summary": "供应商准入、采购合规和关系风险预警正在成为更明确的企业需求，适合沉淀成持续订阅类产品。",
         "app_change": "APP 首页增加供应商预警卡片，突出异常中标、处罚、关系冲突和上下游变化提醒。",
         "app_data_points": [
@@ -150,19 +150,242 @@
   },
   "days": [
     {
+      "date": "2026-12-08",
+      "label": "12月8日",
+      "weekday": "周二",
+      "counts": {
+        "all": 7,
+        "competitor": 0,
+        "demand": 2,
+        "opportunity": 5
+      },
+      "headline": "12月8日新增以商机/事件信号为主，适合转成企查查 APP 商机提醒与 Web 线索筛选",
+      "quick_points": [
+        "当日新增 2 条客户需求与政策信号。",
+        "当日新增 5 条可直接转成产品模块的事件机会。"
+      ],
+      "sections": [
+        {
+          "key": "competitor",
+          "title": "竞品与对标产品动作",
+          "description": "聚焦竞品近期释放的产品动作，以及对企查查 APP / Web 的直接启发。",
+          "empty": "当天未抓取到高相关的竞品或对标产品动作。",
+          "items": []
+        },
+        {
+          "key": "demand",
+          "title": "客户需求与政策信号",
+          "description": "聚焦合规、尽调和监管要求，判断哪些能力更值得优先投入。",
+          "empty": "当天未抓取到高相关的客户需求或政策信号。",
+          "items": [
+            {
+              "title": "筑牢金融防线！太平人寿惠州中心支公司开展反洗钱专题培训活动",
+              "source": "https://xxsb.gz-cmc.com/",
+              "source_url": "https://xxsb.gz-cmc.com",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU25VcXFhZnhId01na2RORllJR3NObWhWWmF4Vk1pZkNDeklzVjVpalNUekpLOUdtNnpNdS0yR0tzaFZtS2drdDNOYUc4WTlpbjhYYlBud0RmanVWZWJLSktzV1JNbGxXalJ2OUs4N0lxenMySGZYM3kzRkRoaXJtY05GNXM?oc=5",
+              "published_at": "2026-12-08T12:50:15+08:00",
+              "published_label": "12-08 12:50",
+              "product_takeaway": "建议把合规场景做成企查查 Web 标准方案，并让 APP 承接订阅提醒和跟进动作。",
+              "app_change": "在 APP 端强化企业风险订阅、异常变更提醒和一键保存尽调结论，满足移动场景下的持续跟进。",
+              "web_change": "在 Web 端形成标准化尽调台，支持受益所有人穿透、处罚诉讼时间线、监控留痕和批量核验。",
+              "app_module": "APP 风险订阅与提醒",
+              "web_module": "Web 合规尽调监控台",
+              "app_data_points": [
+                "受益所有人链路",
+                "异常经营记录",
+                "处罚诉讼摘要"
+              ],
+              "web_data_points": [
+                "受益所有人穿透",
+                "处罚诉讼时间线",
+                "关联风险主体"
+              ]
+            },
+            {
+              "title": "为何“受益所有人”身份过不了关，协定优惠就落空？",
+              "source": "广东新闻",
+              "source_url": "https://www.gd.chinanews.com.cn",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CR3YydjdIc2hTVDl1RFUweDY3dHZPWTFOZnFRMWNoaEYtRmE5aWRyZm8yOFpqaTIxWWNfYzE4aVFPcEMxQ2JnNWlTRnU2c1g1dWZ0RnJRVF9UN0JqT2Izb2p2eDVEU0U2Nk9zUQ?oc=5",
+              "published_at": "2026-12-08T09:15:00+08:00",
+              "published_label": "12-08 09:15",
+              "product_takeaway": "建议把合规场景做成企查查 Web 标准方案，并让 APP 承接订阅提醒和跟进动作。",
+              "app_change": "在 APP 端强化企业风险订阅、异常变更提醒和一键保存尽调结论，满足移动场景下的持续跟进。",
+              "web_change": "在 Web 端形成标准化尽调台，支持受益所有人穿透、处罚诉讼时间线、监控留痕和批量核验。",
+              "app_module": "APP 风险订阅与提醒",
+              "web_module": "Web 合规尽调监控台",
+              "app_data_points": [
+                "受益所有人链路",
+                "异常经营记录",
+                "处罚诉讼摘要"
+              ],
+              "web_data_points": [
+                "受益所有人穿透",
+                "处罚诉讼时间线",
+                "关联风险主体"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "opportunity",
+          "title": "事件机会与可新增模块",
+          "description": "聚焦招投标、项目、中标和供应链事件，判断能否沉淀成企查查的新入口或新模块。",
+          "empty": "当天未抓取到高相关的产品机会信号。",
+          "items": [
+            {
+              "title": "KakaoBank上线“AI消费分析”，按消费习惯提示超支风险",
+              "source": "移动支付网",
+              "source_url": "https://www.mpaypass.com.cn",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vajlfSEpkaENHQk12NExEMlJIMHVTUGY2QWxYSFVGRGNnOE1STTFKVGNHR3hYNnUzMEFTXzI2bGY4bnJ5eVFDU2pFYmZXd1d3U01YOGVCLWZqaVFQQi1Vb01iWQ?oc=5",
+              "published_at": "2026-12-08T18:34:44+08:00",
+              "published_label": "12-08 18:34",
+              "product_takeaway": "建议把 AI 摘要、来源引用和结构化导出变成企查查 APP / Web 的默认能力。",
+              "app_change": "在企业详情页增加常驻 AI 助手入口，支持一键生成风险摘要、控制权结论和追问卡片。",
+              "web_change": "把 Web 查询页升级为多标签工作台，突出来源引用、结构化输出、批量对比和协作批注。",
+              "app_module": "APP 智能尽调助手",
+              "web_module": "Web AI 尽调工作台",
+              "app_data_points": [
+                "企业基础档案",
+                "风险摘要",
+                "控制权结构"
+              ],
+              "web_data_points": [
+                "来源引用链",
+                "结构化字段导出",
+                "批量企业对比"
+              ]
+            },
+            {
+              "title": "上饶银行新一代呼叫中心系统建设项目中标候选人公示",
+              "source": "移动支付网",
+              "source_url": "https://www.mpaypass.com.cn",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56ZEVkTXNsRGpzLVFZWlBxZFR4eVM4blFfMjdYSkVxbTlTT1dWYndsMXphUDFIaGdiVzVfZFduQ21Nb1JWVnE4T01DUFdyQTNUSlUzT2U4SnlWMkVrM1ZMelhzWQ?oc=5",
+              "published_at": "2026-12-08T17:38:00+08:00",
+              "published_label": "12-08 17:38",
+              "product_takeaway": "建议把企查查 APP 做成事件提醒入口，把 Web 做成筛选和批量跟进主阵地。",
+              "app_change": "APP 增加商机雷达流，按行业或区域推送中标、扩产、资质变化和项目启动等事件。",
+              "web_change": "Web 端强化事件筛选、批量导出和跟进名单管理，把商机发现从名单查询升级为事件流。",
+              "app_module": "APP 商机雷达",
+              "web_module": "Web 事件线索筛选台",
+              "app_data_points": [
+                "中标动态",
+                "资质变化",
+                "项目启动"
+              ],
+              "web_data_points": [
+                "招投标动态",
+                "中标企业清单",
+                "融资与扩产事件"
+              ]
+            },
+            {
+              "title": "火炬电子中标：电容项目FJHJ1126成交结果公告",
+              "source": "Sohu",
+              "source_url": "https://m.sohu.com",
+              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQm01X0Nxd1ltY2Nmb0I1bTR1ZFRDaXYtYzlZSmhrX3JkN3BKaDRNZ203TndjS2U2aXExdy1LWDBpWGJTUDE0OTR4OU5IY0VKelRFc19laS1NdHZRNnRzNkpPWHpTamRYcnk1T0E1aUZOUEdmOGZOc2lBaVhGZjFsb3Z5VVB6YTkxYUxXLQ?oc=5",
+              "published_at": "2026-12-08T14:32:21+08:00",
+              "published_label": "12-08 14:32",
+              "product_takeaway": "建议把企查查 APP 做成事件提醒入口，把 Web 做成筛选和批量跟进主阵地。",
+              "app_change": "APP 增加商机雷达流，按行业或区域推送中标、扩产、资质变化和项目启动等事件。",
+              "web_change": "Web 端强化事件筛选、批量导出和跟进名单管理，把商机发现从名单查询升级为事件流。",
+              "app_module": "APP 商机雷达",
+              "web_module": "Web 事件线索筛选台",
+              "app_data_points": [
+                "中标动态",
+                "资质变化",
+                "项目启动"
+              ],
+              "web_data_points": [
+                "招投标动态",
+                "中标企业清单",
+                "融资与扩产事件"
+              ]
+            },
+            {
+              "title": "宁德时代中标：滨州市沾化区财金商贸有限公司储能设备物料采购中标结果公示",
+              "source": "Sohu",
+              "source_url": "https://m.sohu.com",
+              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONjVsTjR0WFJuek8zbTFuSVpiVUs5bDlxeU1CT09iWXI5S3BEZjVsbkVqM3ZpaklxODhSNmNad3RSYWxJcU80bTNPS2pkbk1SOUVhclU0SFJPbzJiUEpxRF80TkVJS3BGM1ZrdUJVUXBySlcwX0IwV3BGTlVkVmhEeEFDQ0I5QkEwSHdzTw?oc=5",
+              "published_at": "2026-12-08T13:56:17+08:00",
+              "published_label": "12-08 13:56",
+              "product_takeaway": "建议把采购风控放在 Web 端形成完整工作台，APP 侧承接高频预警。",
+              "app_change": "APP 首页增加供应商预警卡片，突出异常中标、处罚、关系冲突和上下游变化提醒。",
+              "web_change": "在 Web 端新增采购风控台，支持供应商准入、利益冲突排查、关系图谱和批量核验。",
+              "app_module": "APP 供应商预警卡",
+              "web_module": "Web 采购风控台",
+              "app_data_points": [
+                "异常中标提醒",
+                "供应商处罚摘要",
+                "关系冲突提示"
+              ],
+              "web_data_points": [
+                "供应商关系网络",
+                "利益冲突提示",
+                "招投标记录"
+              ]
+            }
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "title": "筑牢金融防线！太平人寿惠州中心支公司开展反洗钱专题培训活动",
+          "source": "https://xxsb.gz-cmc.com/",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU25VcXFhZnhId01na2RORllJR3NObWhWWmF4Vk1pZkNDeklzVjVpalNUekpLOUdtNnpNdS0yR0tzaFZtS2drdDNOYUc4WTlpbjhYYlBud0RmanVWZWJLSktzV1JNbGxXalJ2OUs4N0lxenMySGZYM3kzRkRoaXJtY05GNXM?oc=5",
+          "source_url": "https://xxsb.gz-cmc.com"
+        },
+        {
+          "title": "为何“受益所有人”身份过不了关，协定优惠就落空？",
+          "source": "广东新闻",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CR3YydjdIc2hTVDl1RFUweDY3dHZPWTFOZnFRMWNoaEYtRmE5aWRyZm8yOFpqaTIxWWNfYzE4aVFPcEMxQ2JnNWlTRnU2c1g1dWZ0RnJRVF9UN0JqT2Izb2p2eDVEU0U2Nk9zUQ?oc=5",
+          "source_url": "https://www.gd.chinanews.com.cn"
+        },
+        {
+          "title": "KakaoBank上线“AI消费分析”，按消费习惯提示超支风险",
+          "source": "移动支付网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vajlfSEpkaENHQk12NExEMlJIMHVTUGY2QWxYSFVGRGNnOE1STTFKVGNHR3hYNnUzMEFTXzI2bGY4bnJ5eVFDU2pFYmZXd1d3U01YOGVCLWZqaVFQQi1Vb01iWQ?oc=5",
+          "source_url": "https://www.mpaypass.com.cn"
+        },
+        {
+          "title": "上饶银行新一代呼叫中心系统建设项目中标候选人公示",
+          "source": "移动支付网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56ZEVkTXNsRGpzLVFZWlBxZFR4eVM4blFfMjdYSkVxbTlTT1dWYndsMXphUDFIaGdiVzVfZFduQ21Nb1JWVnE4T01DUFdyQTNUSlUzT2U4SnlWMkVrM1ZMelhzWQ?oc=5",
+          "source_url": "https://www.mpaypass.com.cn"
+        },
+        {
+          "title": "火炬电子中标：电容项目FJHJ1126成交结果公告",
+          "source": "Sohu",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQm01X0Nxd1ltY2Nmb0I1bTR1ZFRDaXYtYzlZSmhrX3JkN3BKaDRNZ203TndjS2U2aXExdy1LWDBpWGJTUDE0OTR4OU5IY0VKelRFc19laS1NdHZRNnRzNkpPWHpTamRYcnk1T0E1aUZOUEdmOGZOc2lBaVhGZjFsb3Z5VVB6YTkxYUxXLQ?oc=5",
+          "source_url": "https://m.sohu.com"
+        },
+        {
+          "title": "宁德时代中标：滨州市沾化区财金商贸有限公司储能设备物料采购中标结果公示",
+          "source": "Sohu",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONjVsTjR0WFJuek8zbTFuSVpiVUs5bDlxeU1CT09iWXI5S3BEZjVsbkVqM3ZpaklxODhSNmNad3RSYWxJcU80bTNPS2pkbk1SOUVhclU0SFJPbzJiUEpxRF80TkVJS3BGM1ZrdUJVUXBySlcwX0IwV3BGTlVkVmhEeEFDQ0I5QkEwSHdzTw?oc=5",
+          "source_url": "https://m.sohu.com"
+        },
+        {
+          "title": "多空辩论更新：山东路桥子公司预中标3.25亿元省内高速，订单转化与盈利下行分歧",
+          "source": "证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBadkhGUWk2RUxHWDJISlpHUkxJT29JWVJkdFRvTW9tNEpoeGk0Z2duY3hyMDRoTVhlY2Q2V0FvSDdKLXFWbG9YYW1kVkswbEdKS1FXS1IwdE9EQUs2RGFZWjZR?oc=5",
+          "source_url": "https://stock.stockstar.com"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "label": "12月7日",
       "weekday": "周一",
       "counts": {
-        "all": 5,
+        "all": 13,
         "competitor": 0,
-        "demand": 2,
-        "opportunity": 3
+        "demand": 4,
+        "opportunity": 9
       },
       "headline": "12月7日新增以商机/事件信号为主，适合转成企查查 APP 商机提醒与 Web 线索筛选",
       "quick_points": [
-        "当日新增 2 条客户需求与政策信号。",
-        "当日新增 3 条可直接转成产品模块的事件机会。"
+        "当日新增 4 条客户需求与政策信号。",
+        "当日新增 9 条可直接转成产品模块的事件机会。"
       ],
       "sections": [
         {
@@ -183,8 +406,54 @@
               "source": "风闻",
               "source_url": "https://user.guancha.cn",
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nZ1F3SVRkc1JjQk5QeTQ5Ry11TkgtcmtLT2VaY25GMnJtbGJ3RW5DODZadEJ6YkMtd0NRTWpoNUVWcGRieWJXZ3dpRUVBUHB2ZzdLLTMtaC1VWHc?oc=5",
-              "published_at": "2026-12-07T13:22:04+08:00",
-              "published_label": "12-07 13:22",
+              "published_at": "2026-12-07T20:22:25+08:00",
+              "published_label": "12-07 20:22",
+              "product_takeaway": "建议把合规场景做成企查查 Web 标准方案，并让 APP 承接订阅提醒和跟进动作。",
+              "app_change": "在 APP 端强化企业风险订阅、异常变更提醒和一键保存尽调结论，满足移动场景下的持续跟进。",
+              "web_change": "在 Web 端形成标准化尽调台，支持受益所有人穿透、处罚诉讼时间线、监控留痕和批量核验。",
+              "app_module": "APP 风险订阅与提醒",
+              "web_module": "Web 合规尽调监控台",
+              "app_data_points": [
+                "受益所有人链路",
+                "异常经营记录",
+                "处罚诉讼摘要"
+              ],
+              "web_data_points": [
+                "受益所有人穿透",
+                "处罚诉讼时间线",
+                "关联风险主体"
+              ]
+            },
+            {
+              "title": "智启法律服务！湖南金州律所携AIGC合规成果亮相七省AI技能展演",
+              "source": "华声在线",
+              "source_url": "https://changsha.voc.com.cn",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84WUw2M3M3YkZLMjFwcEcyMjJvREkzbXBlUUVjT2JBX21aZ1NEM1hNTGREN0MxR3laclNPZGo2Q1Q5UTRkOUhZeW1McFhRT2dxeTREM0NacjlyR0g3VEpMOUdtQQ?oc=5",
+              "published_at": "2026-12-07T20:07:19+08:00",
+              "published_label": "12-07 20:07",
+              "product_takeaway": "建议把合规场景做成企查查 Web 标准方案，并让 APP 承接订阅提醒和跟进动作。",
+              "app_change": "在 APP 端强化企业风险订阅、异常变更提醒和一键保存尽调结论，满足移动场景下的持续跟进。",
+              "web_change": "在 Web 端形成标准化尽调台，支持受益所有人穿透、处罚诉讼时间线、监控留痕和批量核验。",
+              "app_module": "APP 风险订阅与提醒",
+              "web_module": "Web 合规尽调监控台",
+              "app_data_points": [
+                "受益所有人链路",
+                "异常经营记录",
+                "处罚诉讼摘要"
+              ],
+              "web_data_points": [
+                "受益所有人穿透",
+                "处罚诉讼时间线",
+                "关联风险主体"
+              ]
+            },
+            {
+              "title": "西藏银行因违反支付结算业务等管理规定被罚",
+              "source": "移动支付网",
+              "source_url": "https://www.mpaypass.com.cn",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IZXJYSmZWb0l1MUc2a1hWVGh2UHZsWl9uYUQxZ2JDUXIyRDJndXk0MktPUkN5V2Z6WDY1cFpxTGdUelBHQWdtcElkZVVkck9hWDBVRjRjc0c5NjcyQjZSX19hZw?oc=5",
+              "published_at": "2026-12-07T13:06:38+08:00",
+              "published_label": "12-07 13:06",
               "product_takeaway": "建议把合规场景做成企查查 Web 标准方案，并让 APP 承接订阅提醒和跟进动作。",
               "app_change": "在 APP 端强化企业风险订阅、异常变更提醒和一键保存尽调结论，满足移动场景下的持续跟进。",
               "web_change": "在 Web 端形成标准化尽调台，支持受益所有人穿透、处罚诉讼时间线、监控留痕和批量核验。",
@@ -233,6 +502,52 @@
           "empty": "当天未抓取到高相关的产品机会信号。",
           "items": [
             {
+              "title": "亚通精工(603190):全资子公司中标项目进展暨签订合同",
+              "source": "中财网",
+              "source_url": "https://www.cfi.net.cn",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fblFxV2l3TWtiNW9QeElCeUxzRktaR2IwYnZ3dnRsV25wcXVRaVNscEpoSERvR19XVldIUXBiX3ktR2NwNVg2TTVLWDB5bG1LYWhMUFRn?oc=5",
+              "published_at": "2026-12-07T21:51:57+08:00",
+              "published_label": "12-07 21:51",
+              "product_takeaway": "建议把企查查 APP 做成事件提醒入口，把 Web 做成筛选和批量跟进主阵地。",
+              "app_change": "APP 增加商机雷达流，按行业或区域推送中标、扩产、资质变化和项目启动等事件。",
+              "web_change": "Web 端强化事件筛选、批量导出和跟进名单管理，把商机发现从名单查询升级为事件流。",
+              "app_module": "APP 商机雷达",
+              "web_module": "Web 事件线索筛选台",
+              "app_data_points": [
+                "中标动态",
+                "资质变化",
+                "项目启动"
+              ],
+              "web_data_points": [
+                "招投标动态",
+                "中标企业清单",
+                "融资与扩产事件"
+              ]
+            },
+            {
+              "title": "邮储银行2026-2028年大数据高端专家资源池采购项目中标候选人公示",
+              "source": "移动支付网",
+              "source_url": "https://www.mpaypass.com.cn",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uTkZDaEhuS0RMTzQ5V0ZUVmUyMkFCd0R4NWJPeUczU1lzczhiVVFwTVRESElDdGpRY1BPMDlmYTI3dDU4Mk5KcWE0TlMxa1U5N0FtZEVfNFlCVkFSU2tua1MzVQ?oc=5",
+              "published_at": "2026-12-07T18:16:09+08:00",
+              "published_label": "12-07 18:16",
+              "product_takeaway": "建议把企查查 APP 做成事件提醒入口，把 Web 做成筛选和批量跟进主阵地。",
+              "app_change": "APP 增加商机雷达流，按行业或区域推送中标、扩产、资质变化和项目启动等事件。",
+              "web_change": "Web 端强化事件筛选、批量导出和跟进名单管理，把商机发现从名单查询升级为事件流。",
+              "app_module": "APP 商机雷达",
+              "web_module": "Web 事件线索筛选台",
+              "app_data_points": [
+                "中标动态",
+                "资质变化",
+                "项目启动"
+              ],
+              "web_data_points": [
+                "招投标动态",
+                "中标企业清单",
+                "融资与扩产事件"
+              ]
+            },
+            {
               "title": "山东路桥子公司预中标济南高速项目预期中标价32.54亿元_公司新闻_财经",
               "source": "证券之星",
               "source_url": "https://wap.stockstar.com",
@@ -256,35 +571,12 @@
               ]
             },
             {
-              "title": "光大银行财富管理开放生态运营-手机银行体验升级与AI资配助手运营推广项目中标候选人公示",
-              "source": "移动支付网",
-              "source_url": "https://www.mpaypass.com.cn",
-              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FUjhIcmhYMVEyVzZsZzBnMHZ2TW0yZHZHRFBCYzh3N2llRUEyWDFkeFh6TWFPMzNIR1lKT3FZNm1TWGRfSWRjWFpyTkxHeE1sWHdIYkRWbnRxYjhnWFQ2ZURKOA?oc=5",
-              "published_at": "2026-12-07T09:21:57+08:00",
-              "published_label": "12-07 09:21",
-              "product_takeaway": "建议把企查查 APP 做成事件提醒入口，把 Web 做成筛选和批量跟进主阵地。",
-              "app_change": "APP 增加商机雷达流，按行业或区域推送中标、扩产、资质变化和项目启动等事件。",
-              "web_change": "Web 端强化事件筛选、批量导出和跟进名单管理，把商机发现从名单查询升级为事件流。",
-              "app_module": "APP 商机雷达",
-              "web_module": "Web 事件线索筛选台",
-              "app_data_points": [
-                "中标动态",
-                "资质变化",
-                "项目启动"
-              ],
-              "web_data_points": [
-                "招投标动态",
-                "中标企业清单",
-                "融资与扩产事件"
-              ]
-            },
-            {
-              "title": "光伏价格趋势：组件均价0.73元/W！逆变器报价0.10元/W！大EPC分布式2.39元/W，集中式2.51元/W！本周10GW光伏招中标项目【光伏·周分析】",
-              "source": "国际太阳能光伏网",
-              "source_url": "https://msolar.in-en.com",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfWHZQQk9lSUJRVU5uUEsyWEdXa0Q3ZDk3UEZ6eC0tOFZpcXlKT2lsR3piTndLaUZwMkJfb25DQ0dxdGZMUmI1bUNtNDdpNUNCUktIWkV2a3VGanRGMVE?oc=5",
-              "published_at": "2026-12-07T08:53:46+08:00",
-              "published_label": "12-07 08:53",
+              "title": "美芯片管制冲击建筑股 330亿工程商机未熄 | e南洋",
+              "source": "e南洋",
+              "source_url": "https://www.enanyang.my",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tbGdVeUpWenA5T0w0MG9CWGpvaGNlU1VNbHA4Q011bFZoRTRNZlUzallMZTRaQXpmbjM1Rm15RGJkU3lUU3BSdzhleXota3RGWDhKUU5UcEhrY1p3N3p6TllrWQ?oc=5",
+              "published_at": "2026-12-07T14:34:36+08:00",
+              "published_label": "12-07 14:34",
               "product_takeaway": "建议把企查查 APP 做成事件提醒入口，把 Web 做成筛选和批量跟进主阵地。",
               "app_change": "APP 增加商机雷达流，按行业或区域推送中标、扩产、资质变化和项目启动等事件。",
               "web_change": "Web 端强化事件筛选、批量导出和跟进名单管理，把商机发现从名单查询升级为事件流。",
@@ -312,10 +604,34 @@
           "source_url": "https://user.guancha.cn"
         },
         {
+          "title": "智启法律服务！湖南金州律所携AIGC合规成果亮相七省AI技能展演",
+          "source": "华声在线",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84WUw2M3M3YkZLMjFwcEcyMjJvREkzbXBlUUVjT2JBX21aZ1NEM1hNTGREN0MxR3laclNPZGo2Q1Q5UTRkOUhZeW1McFhRT2dxeTREM0NacjlyR0g3VEpMOUdtQQ?oc=5",
+          "source_url": "https://changsha.voc.com.cn"
+        },
+        {
+          "title": "西藏银行因违反支付结算业务等管理规定被罚",
+          "source": "移动支付网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IZXJYSmZWb0l1MUc2a1hWVGh2UHZsWl9uYUQxZ2JDUXIyRDJndXk0MktPUkN5V2Z6WDY1cFpxTGdUelBHQWdtcElkZVVkck9hWDBVRjRjc0c5NjcyQjZSX19hZw?oc=5",
+          "source_url": "https://www.mpaypass.com.cn"
+        },
+        {
           "title": "民生银行深圳分行被罚450万元：未按规定开展客户尽职调查等",
           "source": "财中社",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvdHQyeGZESDJhZXlkWmotRlQwOElmUkwwbDhTNTRqRnZCWGdVSGN5NUdYTWNLelV3QVNJdVJuSWo3T3k1N3dwYVItNnk1RDBkQ0hsc3dJemZDNDl4UHF3ZlFBNDQ?oc=5",
           "source_url": "https://m.caizhongshe.cn"
+        },
+        {
+          "title": "亚通精工(603190):全资子公司中标项目进展暨签订合同",
+          "source": "中财网",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fblFxV2l3TWtiNW9QeElCeUxzRktaR2IwYnZ3dnRsV25wcXVRaVNscEpoSERvR19XVldIUXBiX3ktR2NwNVg2TTVLWDB5bG1LYWhMUFRn?oc=5",
+          "source_url": "https://www.cfi.net.cn"
+        },
+        {
+          "title": "邮储银行2026-2028年大数据高端专家资源池采购项目中标候选人公示",
+          "source": "移动支付网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uTkZDaEhuS0RMTzQ5V0ZUVmUyMkFCd0R4NWJPeUczU1lzczhiVVFwTVRESElDdGpRY1BPMDlmYTI3dDU4Mk5KcWE0TlMxa1U5N0FtZEVfNFlCVkFSU2tua1MzVQ?oc=5",
+          "source_url": "https://www.mpaypass.com.cn"
         },
         {
           "title": "山东路桥子公司预中标济南高速项目预期中标价32.54亿元_公司新闻_财经",
@@ -324,16 +640,10 @@
           "source_url": "https://wap.stockstar.com"
         },
         {
-          "title": "光大银行财富管理开放生态运营-手机银行体验升级与AI资配助手运营推广项目中标候选人公示",
-          "source": "移动支付网",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FUjhIcmhYMVEyVzZsZzBnMHZ2TW0yZHZHRFBCYzh3N2llRUEyWDFkeFh6TWFPMzNIR1lKT3FZNm1TWGRfSWRjWFpyTkxHeE1sWHdIYkRWbnRxYjhnWFQ2ZURKOA?oc=5",
-          "source_url": "https://www.mpaypass.com.cn"
-        },
-        {
-          "title": "光伏价格趋势：组件均价0.73元/W！逆变器报价0.10元/W！大EPC分布式2.39元/W，集中式2.51元/W！本周10GW光伏招中标项目【光伏·周分析】",
-          "source": "国际太阳能光伏网",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfWHZQQk9lSUJRVU5uUEsyWEdXa0Q3ZDk3UEZ6eC0tOFZpcXlKT2lsR3piTndLaUZwMkJfb25DQ0dxdGZMUmI1bUNtNDdpNUNCUktIWkV2a3VGanRGMVE?oc=5",
-          "source_url": "https://msolar.in-en.com"
+          "title": "美芯片管制冲击建筑股 330亿工程商机未熄 | e南洋",
+          "source": "e南洋",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tbGdVeUpWenA5T0w0MG9CWGpvaGNlU1VNbHA4Q011bFZoRTRNZlUzallMZTRaQXpmbjM1Rm15RGJkU3lUU3BSdzhleXota3RGWDhKUU5UcEhrY1p3N3p6TllrWQ?oc=5",
+          "source_url": "https://www.enanyang.my"
         }
       ]
     },
@@ -368,10 +678,10 @@
           "items": [
             {
               "title": "英伟达台湾出货合规审查：全球AI芯片供应链进入全链路追溯阶段",
-              "source": "微博",
-              "source_url": "https://weibo.com",
-              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWRLY2hwVF9IOUVKT18tWERPbG44cnBacWtOT1NPZ3lUMEZnaFZteGRjM3MyWGV3MU9OY2RLZWtDbU1adzVKUjRmWER3TEMzQ0dsTVM2NmEwaUxFVlNUV1dCSGVrcmt2SkYtXzV2b3ZPbTRITGhYWm9wLU9UYU1pSEJyVV9COTQ?oc=5",
-              "published_at": "2026-12-06T15:27:26+08:00",
+              "source": "news.qq.com",
+              "source_url": "https://news.qq.com",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95MlVtc1dqdUVtQ0xBR002Y3hXaXh5RXdhanp5SnFJVXEyZElOU0lXaHlNdVMzTEZ2NktpeGlaYkdLclZIeGhybW1tTTZxeFF2OFdhcmxn?oc=5",
+              "published_at": "2026-12-06T15:27:57+08:00",
               "published_label": "12-06 15:27",
               "product_takeaway": "建议把合规场景做成企查查 Web 标准方案，并让 APP 承接订阅提醒和跟进动作。",
               "app_change": "在 APP 端强化企业风险订阅、异常变更提醒和一键保存尽调结论，满足移动场景下的持续跟进。",
@@ -472,9 +782,9 @@
       "citations": [
         {
           "title": "英伟达台湾出货合规审查：全球AI芯片供应链进入全链路追溯阶段",
-          "source": "微博",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWRLY2hwVF9IOUVKT18tWERPbG44cnBacWtOT1NPZ3lUMEZnaFZteGRjM3MyWGV3MU9OY2RLZWtDbU1adzVKUjRmWER3TEMzQ0dsTVM2NmEwaUxFVlNUV1dCSGVrcmt2SkYtXzV2b3ZPbTRITGhYWm9wLU9UYU1pSEJyVV9COTQ?oc=5",
-          "source_url": "https://weibo.com"
+          "source": "news.qq.com",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95MlVtc1dqdUVtQ0xBR002Y3hXaXh5RXdhanp5SnFJVXEyZElOU0lXaHlNdVMzTEZ2NktpeGlaYkdLclZIeGhybW1tTTZxeFF2OFdhcmxn?oc=5",
+          "source_url": "https://news.qq.com"
         },
         {
           "title": "美众议院公布黄仁勋闭门质询实录涉先进芯片合规审查: 国际 : 财经日报",
@@ -501,15 +811,15 @@
       "label": "12月5日",
       "weekday": "周六",
       "counts": {
-        "all": 10,
+        "all": 5,
         "competitor": 0,
-        "demand": 3,
-        "opportunity": 7
+        "demand": 2,
+        "opportunity": 3
       },
       "headline": "12月5日新增以商机/事件信号为主，适合转成企查查 APP 商机提醒与 Web 线索筛选",
       "quick_points": [
-        "当日新增 3 条客户需求与政策信号。",
-        "当日新增 7 条可直接转成产品模块的事件机会。"
+        "当日新增 2 条客户需求与政策信号。",
+        "当日新增 3 条可直接转成产品模块的事件机会。"
       ],
       "sections": [
         {
@@ -555,29 +865,6 @@
               "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKaDN1ajlMOHBsMDRQeW11QkVqOE5GVC1PZEFjdVduME5wckxTUk0xbGFIVkRvS0I4b2hqaFhBNlpXajFmaUZITE5fdjhDQVZmXzJyMkZn?oc=5",
               "published_at": "2026-12-05T13:56:05+08:00",
               "published_label": "12-05 13:56",
-              "product_takeaway": "建议把合规场景做成企查查 Web 标准方案，并让 APP 承接订阅提醒和跟进动作。",
-              "app_change": "在 APP 端强化企业风险订阅、异常变更提醒和一键保存尽调结论，满足移动场景下的持续跟进。",
-              "web_change": "在 Web 端形成标准化尽调台，支持受益所有人穿透、处罚诉讼时间线、监控留痕和批量核验。",
-              "app_module": "APP 风险订阅与提醒",
-              "web_module": "Web 合规尽调监控台",
-              "app_data_points": [
-                "受益所有人链路",
-                "异常经营记录",
-                "处罚诉讼摘要"
-              ],
-              "web_data_points": [
-                "受益所有人穿透",
-                "处罚诉讼时间线",
-                "关联风险主体"
-              ]
-            },
-            {
-              "title": "英伟达再度延迟10-Q：受控产品审查如何重塑AI芯片合规与算力供应链",
-              "source": "微博",
-              "source_url": "https://weibo.com",
-              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdmhVU21JNWNDUGwwbTE5bTk3b01rb0ZjYW9na1Q0UjZTb3EzYmJxMjk2R01BaEo0eXNIVE5taXMwYTdpdUlGbWJzbzBLNW04dDRJUFh2eFhIb251TjU2M3dVVjBjTHZpQ1pKUkhhOG0wUG9yNTZYakRyNTRHdU92Q3Bqb3ZYbHc?oc=5",
-              "published_at": "2026-12-05T07:36:30+08:00",
-              "published_label": "12-05 07:36",
               "product_takeaway": "建议把合规场景做成企查查 Web 标准方案，并让 APP 承接订阅提醒和跟进动作。",
               "app_change": "在 APP 端强化企业风险订阅、异常变更提醒和一键保存尽调结论，满足移动场景下的持续跟进。",
               "web_change": "在 Web 端形成标准化尽调台，支持受益所有人穿透、处罚诉讼时间线、监控留痕和批量核验。",
@@ -670,29 +957,6 @@
                 "中标企业清单",
                 "融资与扩产事件"
               ]
-            },
-            {
-              "title": "多空辩论更新：北京科锐国网中标5.41亿元占营收25.14%，订单能否转化为利润",
-              "source": "证券之星",
-              "source_url": "https://stock.stockstar.com",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfa3ZSMGgycXhnU24zYXo4TEhESTlUMjF6UXp0N1MtZzZhTXcyU1hrbnNXb3k0bFFibGVuc29rMWFoQl84d2trekxnMWcwWmd6Z2taR2JSbUhQUFh6cTVHLW53?oc=5",
-              "published_at": "2026-12-05T03:13:08+08:00",
-              "published_label": "12-05 03:13",
-              "product_takeaway": "建议把企查查 APP 做成事件提醒入口，把 Web 做成筛选和批量跟进主阵地。",
-              "app_change": "APP 增加商机雷达流，按行业或区域推送中标、扩产、资质变化和项目启动等事件。",
-              "web_change": "Web 端强化事件筛选、批量导出和跟进名单管理，把商机发现从名单查询升级为事件流。",
-              "app_module": "APP 商机雷达",
-              "web_module": "Web 事件线索筛选台",
-              "app_data_points": [
-                "中标动态",
-                "资质变化",
-                "项目启动"
-              ],
-              "web_data_points": [
-                "招投标动态",
-                "中标企业清单",
-                "融资与扩产事件"
-              ]
             }
           ]
         }
@@ -711,12 +975,6 @@
           "source_url": "https://www.sohu.com"
         },
         {
-          "title": "英伟达再度延迟10-Q：受控产品审查如何重塑AI芯片合规与算力供应链",
-          "source": "微博",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdmhVU21JNWNDUGwwbTE5bTk3b01rb0ZjYW9na1Q0UjZTb3EzYmJxMjk2R01BaEo0eXNIVE5taXMwYTdpdUlGbWJzbzBLNW04dDRJUFh2eFhIb251TjU2M3dVVjBjTHZpQ1pKUkhhOG0wUG9yNTZYakRyNTRHdU92Q3Bqb3ZYbHc?oc=5",
-          "source_url": "https://weibo.com"
-        },
-        {
           "title": "智昌集团蜂智焊接机器人中标大船天津千万级项目",
           "source": "新浪网",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd0tSNzhqLVh3LWFpWFpzSjJsRmJTbW8wS25lWjc2X2pFRDRlQXdIeVExNDNRNXZFOFUtei1hSXJ4ZHpiWEt4X0V0eTh6RUZhS0tOWTdiRkIySFVGcUNpRHdsdWVEX3IyTWJpYjJMMVZiSTFpaXNPbEFqZk5VSXZYV2VKZ2owRS1nWTk5NzlzWQ?oc=5",
@@ -733,18 +991,6 @@
           "source": "Sohu",
           "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQTlQX2VQbnRMcktjMlc1WEtMb0xhc2I3V2lJZy1OZlVJZExPcTM0NlRxcGZObm5tOUlZN0lobklja2xNRHIzU3luSjJOVnQ5c3ltYVd0dkNiSnNNRUJucFlKUnBjeGxJZnVEa1JLSzNFZHlKcUZEcHBELVp6aXpYQTN6eUF0bUFwOVhKR3VsSHRVbFRxWjN1dFNDclhhTThBY1ctRnBuUlNzNmQxNEZSelVBa00yMGM5SEhiODRjd1dnTlNOVnRoSXJhUk1nWFlieHdhYkE5MFlFSW5RNDRJQkNCYnJ4ZERma2VheXNjUmtnMDlHVTJNMGRPZkE0UQ?oc=5",
           "source_url": "https://m.sohu.com"
-        },
-        {
-          "title": "多空辩论更新：北京科锐国网中标5.41亿元占营收25.14%，订单能否转化为利润",
-          "source": "证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfa3ZSMGgycXhnU24zYXo4TEhESTlUMjF6UXp0N1MtZzZhTXcyU1hrbnNXb3k0bFFibGVuc29rMWFoQl84d2trekxnMWcwWmd6Z2taR2JSbUhQUFh6cTVHLW53?oc=5",
-          "source_url": "https://stock.stockstar.com"
-        },
-        {
-          "title": "多空辩论更新：*ST建艺中标1.51亿元珠海项目，订单萎缩与净资产归零分歧未解",
-          "source": "证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VUU9HcHVjOWdHZGQybmJWOVJnR1hzLTJ2MFd2Zi0tdl95c0lwOVA4NFZ1clRWUFlOTjU3QkpxdVV3NFlCYWhXLXpMTFZ6MU04UmJwall3eDczZFB5T3BkQ3Bn?oc=5",
-          "source_url": "https://stock.stockstar.com"
         }
       ]
     },
@@ -753,16 +999,16 @@
       "label": "12月4日",
       "weekday": "周五",
       "counts": {
-        "all": 10,
-        "competitor": 1,
-        "demand": 4,
-        "opportunity": 5
+        "all": 8,
+        "competitor": 2,
+        "demand": 2,
+        "opportunity": 4
       },
       "headline": "12月4日新增以商机/事件信号为主，适合转成企查查 APP 商机提醒与 Web 线索筛选",
       "quick_points": [
-        "当日新增 1 条竞品 / 对标产品动作。",
-        "当日新增 4 条客户需求与政策信号。",
-        "当日新增 5 条可直接转成产品模块的事件机会。"
+        "当日新增 2 条竞品 / 对标产品动作。",
+        "当日新增 2 条客户需求与政策信号。",
+        "当日新增 4 条可直接转成产品模块的事件机会。"
       ],
       "sections": [
         {
@@ -771,6 +1017,29 @@
           "description": "聚焦竞品近期释放的产品动作，以及对企查查 APP / Web 的直接启发。",
           "empty": "当天未抓取到高相关的竞品或对标产品动作。",
           "items": [
+            {
+              "title": "新经济独角兽百强榜发布，大数据行业企查查排名第一",
+              "source": "铅笔道",
+              "source_url": "https://www.pencilnews.cn",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUVl9Oak1LZXFqcWM3VjR0RGdwa3BSbEF5ZHR3MWJhdXE3UFUxeGtvb1h5UHF2aTNWZUlkRmZkVFJaRFJEY1hIWDRmWnFzZnpXYnJCY0hza3RPTEhDcE5zSVJuV2ZqZw?oc=5",
+              "published_at": "2026-12-04T18:08:46+08:00",
+              "published_label": "12-04 18:08",
+              "product_takeaway": "建议把 AI 摘要、来源引用和结构化导出变成企查查 APP / Web 的默认能力。",
+              "app_change": "在企业详情页增加常驻 AI 助手入口，支持一键生成风险摘要、控制权结论和追问卡片。",
+              "web_change": "把 Web 查询页升级为多标签工作台，突出来源引用、结构化输出、批量对比和协作批注。",
+              "app_module": "APP 智能尽调助手",
+              "web_module": "Web AI 尽调工作台",
+              "app_data_points": [
+                "企业基础档案",
+                "风险摘要",
+                "控制权结构"
+              ],
+              "web_data_points": [
+                "来源引用链",
+                "结构化字段导出",
+                "批量企业对比"
+              ]
+            },
             {
               "title": "视频：Rose Theatre Kingston《THE WIND IN THE WILLOWS》预告片发布",
               "source": "BroadwayWorld",
@@ -803,58 +1072,12 @@
           "empty": "当天未抓取到高相关的客户需求或政策信号。",
           "items": [
             {
-              "title": "民生银行深圳分行被罚450万，涉未尽职调查等-yeeyi",
-              "source": "yeeyi",
-              "source_url": "https://www.yeeyi.com",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94X2VVWUtkdzMxUTBWSWl2eGhDZWVTZXltQnJteWJTa0RnNG8ydzNYY2xHU1p3VlVLbmMtUzE3ZXpSN3ZsUllxWl9sTjB3WHRYZnV6UXpB?oc=5",
-              "published_at": "2026-12-04T21:00:03+08:00",
-              "published_label": "12-04 21:00",
-              "product_takeaway": "建议把合规场景做成企查查 Web 标准方案，并让 APP 承接订阅提醒和跟进动作。",
-              "app_change": "在 APP 端强化企业风险订阅、异常变更提醒和一键保存尽调结论，满足移动场景下的持续跟进。",
-              "web_change": "在 Web 端形成标准化尽调台，支持受益所有人穿透、处罚诉讼时间线、监控留痕和批量核验。",
-              "app_module": "APP 风险订阅与提醒",
-              "web_module": "Web 合规尽调监控台",
-              "app_data_points": [
-                "受益所有人链路",
-                "异常经营记录",
-                "处罚诉讼摘要"
-              ],
-              "web_data_points": [
-                "受益所有人穿透",
-                "处罚诉讼时间线",
-                "关联风险主体"
-              ]
-            },
-            {
               "title": "反洗钱小课堂丨最高检、公安部发布依法惩治洗钱犯罪典型案例",
               "source": "新浪财经",
               "source_url": "https://finance.sina.com.cn",
               "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb3haSW1DaUN3cnQ1cFMtazIyM3lDQ3c2T1RkbGtSWXJrQmFhaHV6OWZBb1ZCbjRSWlhuTURhUFdzSnUyYkFMVmVsbmp1Q3c0UnVJMkFYUS00SlBZWWtkX0dXclZzb2RwSjFBMlFfcm9jUW12Z3JkNUcycGp3bmNucW5lRnZvOWhMU2hHZ1JTbw?oc=5",
               "published_at": "2026-12-04T19:00:00+08:00",
               "published_label": "12-04 19:00",
-              "product_takeaway": "建议把合规场景做成企查查 Web 标准方案，并让 APP 承接订阅提醒和跟进动作。",
-              "app_change": "在 APP 端强化企业风险订阅、异常变更提醒和一键保存尽调结论，满足移动场景下的持续跟进。",
-              "web_change": "在 Web 端形成标准化尽调台，支持受益所有人穿透、处罚诉讼时间线、监控留痕和批量核验。",
-              "app_module": "APP 风险订阅与提醒",
-              "web_module": "Web 合规尽调监控台",
-              "app_data_points": [
-                "受益所有人链路",
-                "异常经营记录",
-                "处罚诉讼摘要"
-              ],
-              "web_data_points": [
-                "受益所有人穿透",
-                "处罚诉讼时间线",
-                "关联风险主体"
-              ]
-            },
-            {
-              "title": "践行金融为民初心 筑牢全民反洗钱防线—北京银行深圳分行全力守护群众金融安全",
-              "source": "Sohu",
-              "source_url": "https://www.sohu.com",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50cWRQWkstTnNlZHp4aTlROU9uSFg5MFVQdFlyR1RyMDNySVRabW9vNDUxNURWMk5ZU0ZYYTV4TVBiSE50OC1TNllTaDk4QU9MbGNOR1d3?oc=5",
-              "published_at": "2026-12-04T07:13:59+08:00",
-              "published_label": "12-04 07:13",
               "product_takeaway": "建议把合规场景做成企查查 Web 标准方案，并让 APP 承接订阅提醒和跟进动作。",
               "app_change": "在 APP 端强化企业风险订阅、异常变更提醒和一键保存尽调结论，满足移动场景下的持续跟进。",
               "web_change": "在 Web 端形成标准化尽调台，支持受益所有人穿透、处罚诉讼时间线、监控留痕和批量核验。",
@@ -999,22 +1222,10 @@
       ],
       "citations": [
         {
-          "title": "民生银行深圳分行被罚450万，涉未尽职调查等-yeeyi",
-          "source": "yeeyi",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94X2VVWUtkdzMxUTBWSWl2eGhDZWVTZXltQnJteWJTa0RnNG8ydzNYY2xHU1p3VlVLbmMtUzE3ZXpSN3ZsUllxWl9sTjB3WHRYZnV6UXpB?oc=5",
-          "source_url": "https://www.yeeyi.com"
-        },
-        {
           "title": "反洗钱小课堂丨最高检、公安部发布依法惩治洗钱犯罪典型案例",
           "source": "新浪财经",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb3haSW1DaUN3cnQ1cFMtazIyM3lDQ3c2T1RkbGtSWXJrQmFhaHV6OWZBb1ZCbjRSWlhuTURhUFdzSnUyYkFMVmVsbmp1Q3c0UnVJMkFYUS00SlBZWWtkX0dXclZzb2RwSjFBMlFfcm9jUW12Z3JkNUcycGp3bmNucW5lRnZvOWhMU2hHZ1JTbw?oc=5",
           "source_url": "https://finance.sina.com.cn"
-        },
-        {
-          "title": "践行金融为民初心 筑牢全民反洗钱防线—北京银行深圳分行全力守护群众金融安全",
-          "source": "Sohu",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50cWRQWkstTnNlZHp4aTlROU9uSFg5MFVQdFlyR1RyMDNySVRabW9vNDUxNURWMk5ZU0ZYYTV4TVBiSE50OC1TNllTaDk4QU9MbGNOR1d3?oc=5",
-          "source_url": "https://www.sohu.com"
         },
         {
           "title": "彩票和博彩：防止洗钱不仅仅是监管授权的问题。",
@@ -1027,6 +1238,12 @@
           "source": "微博",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQjBBdld1TFY0TWl0a01IZlFTQk5XSGdSaTVoajVoYkMyNS12dGJjNFhRSTVfQWx3YkRKMjYwMUJkTUtrZnJVSlB0RlRabUFXLU9LYmdSUG50SHY4YU5tZEp0ZTlseWNOVnY2dlJJZkxSc0dCb1lIcy01QkViNjV5WFlxQnY?oc=5",
           "source_url": "https://weibo.com"
+        },
+        {
+          "title": "新经济独角兽百强榜发布，大数据行业企查查排名第一",
+          "source": "铅笔道",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUVl9Oak1LZXFqcWM3VjR0RGdwa3BSbEF5ZHR3MWJhdXE3UFUxeGtvb1h5UHF2aTNWZUlkRmZkVFJaRFJEY1hIWDRmWnFzZnpXYnJCY0hza3RPTEhDcE5zSVJuV2ZqZw?oc=5",
+          "source_url": "https://www.pencilnews.cn"
         },
         {
           "title": "马星携天地通数码网络 拓雪柔3项目数据中心商机",
@@ -1045,6 +1262,12 @@
           "source": "Sohu",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ucGlmTzlhcEFKb0RFQ3doSm9yalFEbjF3LXloWFVFZVBEb2cxSzhkLVNma3JWVXFDM2V6d0d0NERLSUdzVlBOTW1ZWnFRR2NmdFFKY3ln?oc=5",
           "source_url": "https://www.sohu.com"
+        },
+        {
+          "title": "视频：Rose Theatre Kingston《THE WIND IN THE WILLOWS》预告片发布",
+          "source": "BroadwayWorld",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb2F2TUZNN2E1SXpJQmxFZ3dMajZkN0N5dW9BendqcHRxcDNDdHdUY0lfSnRfV3dfQlRZVS1TN1JXY1ZqSGFKZVl1UWZveUVFTTJzM0dNQllyYjN2OHhsQmdnejhBVFJmWHlybjFIVFRQU3VrOVQ4b29uT0M2eXBwNWFVZkotVmFWcS1QUWwzNE9tNEVzYVctYS1fRlE0TmpJWkZQN2dvaDZSc1ZQeFRBR193M2M?oc=5",
+          "source_url": "https://www.broadwayworld.com"
         }
       ]
     },
@@ -1053,16 +1276,15 @@
       "label": "12月3日",
       "weekday": "周四",
       "counts": {
-        "all": 18,
-        "competitor": 1,
-        "demand": 3,
-        "opportunity": 14
+        "all": 11,
+        "competitor": 0,
+        "demand": 2,
+        "opportunity": 9
       },
       "headline": "12月3日新增以商机/事件信号为主，适合转成企查查 APP 商机提醒与 Web 线索筛选",
       "quick_points": [
-        "当日新增 1 条竞品 / 对标产品动作。",
-        "当日新增 3 条客户需求与政策信号。",
-        "当日新增 14 条可直接转成产品模块的事件机会。"
+        "当日新增 2 条客户需求与政策信号。",
+        "当日新增 9 条可直接转成产品模块的事件机会。"
       ],
       "sections": [
         {
@@ -1070,31 +1292,7 @@
           "title": "竞品与对标产品动作",
           "description": "聚焦竞品近期释放的产品动作，以及对企查查 APP / Web 的直接启发。",
           "empty": "当天未抓取到高相关的竞品或对标产品动作。",
-          "items": [
-            {
-              "title": "新经济独角兽百强榜发布，DeepSeek、小红书、企查查等企业登顶",
-              "source": "新浪财经",
-              "source_url": "https://finance.sina.com.cn",
-              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2lfQlo4R0plbHQ5bGJSNHR3R3REX1k2WV9wMWx4WHM3YTN0Ml8yUUtaeWgxb0FrOVV2WU51aUxTSE4wWG5hV1R5bWZobGlPUlRXcHNPMEpuMjRkOWV4MDZkQllfSHdjVlBqMC1fbnprQkNMZUNlc1ktYXhtcHpRT21KdzMtNUU?oc=5",
-              "published_at": "2026-12-03T16:04:31+08:00",
-              "published_label": "12-03 16:04",
-              "product_takeaway": "建议把 AI 摘要、来源引用和结构化导出变成企查查 APP / Web 的默认能力。",
-              "app_change": "在企业详情页增加常驻 AI 助手入口，支持一键生成风险摘要、控制权结论和追问卡片。",
-              "web_change": "把 Web 查询页升级为多标签工作台，突出来源引用、结构化输出、批量对比和协作批注。",
-              "app_module": "APP 智能尽调助手",
-              "web_module": "Web AI 尽调工作台",
-              "app_data_points": [
-                "企业基础档案",
-                "风险摘要",
-                "控制权结构"
-              ],
-              "web_data_points": [
-                "来源引用链",
-                "结构化字段导出",
-                "批量企业对比"
-              ]
-            }
-          ]
+          "items": []
         },
         {
           "key": "demand",
@@ -1109,29 +1307,6 @@
               "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUU9MX0hOeVlNSEV3QV9aVUtuZ1daYWJYbXZJVDMxQ3JxQURaVGFkQ0pDN3hFZ1VuckdDd2ZEME5ENmQwRHFiekpjQm9jaE5VZmxGX0I0Z3UzdmNjTFZ2WmRYMFUtVFpvWEM3blVEQVdqaXdsMmVQZHpxNkFSSzBIbnQ0NWZtOFFCcVo5NndB?oc=5",
               "published_at": "2026-12-03T15:15:32+08:00",
               "published_label": "12-03 15:15",
-              "product_takeaway": "建议把合规场景做成企查查 Web 标准方案，并让 APP 承接订阅提醒和跟进动作。",
-              "app_change": "在 APP 端强化企业风险订阅、异常变更提醒和一键保存尽调结论，满足移动场景下的持续跟进。",
-              "web_change": "在 Web 端形成标准化尽调台，支持受益所有人穿透、处罚诉讼时间线、监控留痕和批量核验。",
-              "app_module": "APP 风险订阅与提醒",
-              "web_module": "Web 合规尽调监控台",
-              "app_data_points": [
-                "受益所有人链路",
-                "异常经营记录",
-                "处罚诉讼摘要"
-              ],
-              "web_data_points": [
-                "受益所有人穿透",
-                "处罚诉讼时间线",
-                "关联风险主体"
-              ]
-            },
-            {
-              "title": "黄仁勋就AI芯片客户审查接受问询，称未向转运客户出售受限芯片",
-              "source": "腾讯新闻",
-              "source_url": "https://news.qq.com",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UampfckV2WWNLUUJ3cElpdUV0QjQ0X2wyZVJ6TkE1Y1A5dzVIWllhdTd0SUk5Vi13Z1RBN0lHdjBhRUhOWDM2MHJBMzh4QkdfYld4ZVZR?oc=5",
-              "published_at": "2026-12-03T14:21:11+08:00",
-              "published_label": "12-03 14:21",
               "product_takeaway": "建议把合规场景做成企查查 Web 标准方案，并让 APP 承接订阅提醒和跟进动作。",
               "app_change": "在 APP 端强化企业风险订阅、异常变更提醒和一键保存尽调结论，满足移动场景下的持续跟进。",
               "web_change": "在 Web 端形成标准化尽调台，支持受益所有人穿透、处罚诉讼时间线、监控留痕和批量核验。",
@@ -1226,12 +1401,12 @@
               ]
             },
             {
-              "title": "航发动力招标结果：炉类设备中标公告",
+              "title": "特锐德中标：广东电网公司2026年35kV预制舱变电站专项招标中标公告",
               "source": "Sohu",
               "source_url": "https://www.sohu.com",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55V0JiVnhmbFBPYzV0VzgwcWxRaVlXQ2sybGh2S0VMajdzWGY3NnhCTUNqXzZYSGUtS0YyMFpuRkN6bGRmTXl3a2pfdjhiY2RYLTg1R0h3?oc=5",
-              "published_at": "2026-12-03T14:56:16+08:00",
-              "published_label": "12-03 14:56",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50ZTFhUE5OcVRZNmF0d0p3UTlYaUIyM3QtOGhMdDdpT00ydEMzMTd3OFFCdUVHakJodGlGaWRCeHFfbFhxbHYzZ2JTcWROMVRna1dEZ2Jn?oc=5",
+              "published_at": "2026-12-03T14:32:27+08:00",
+              "published_label": "12-03 14:32",
               "product_takeaway": "建议把企查查 APP 做成事件提醒入口，把 Web 做成筛选和批量跟进主阵地。",
               "app_change": "APP 增加商机雷达流，按行业或区域推送中标、扩产、资质变化和项目启动等事件。",
               "web_change": "Web 端强化事件筛选、批量导出和跟进名单管理，把商机发现从名单查询升级为事件流。",
@@ -1249,11 +1424,11 @@
               ]
             },
             {
-              "title": "中航西飞招标结果：数据存储(档案管理系统)中标公告",
+              "title": "海康威视中标：晋能控股煤业集团有限公司工业视频监管平台升级中标结果公示",
               "source": "Sohu",
-              "source_url": "https://www.sohu.com",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ReGcyRVdULUM2cDFPejBEQTE5Y3A4X0txcFBwR0pVMHBfODF0dzVDTzhOQXBudmt3eWhkY2hEZU9RdmtqUzloRXBkRkwtRDVmX0dkMEp3?oc=5",
-              "published_at": "2026-12-03T14:32:29+08:00",
+              "source_url": "https://roll.sohu.com",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JRXF6YWg3Y19TZG93bkVDc0tOeFpyczRkVGNhWnJZdjdkb0JFLWEzcVdRd1RCdDBLT1A4bTRvNGJyTnhWbko2T21jcDc4SUJYcVBHN2FfQQ?oc=5",
+              "published_at": "2026-12-03T14:32:07+08:00",
               "published_label": "12-03 14:32",
               "product_takeaway": "建议把企查查 APP 做成事件提醒入口，把 Web 做成筛选和批量跟进主阵地。",
               "app_change": "APP 增加商机雷达流，按行业或区域推送中标、扩产、资质变化和项目启动等事件。",
@@ -1282,12 +1457,6 @@
           "source_url": "https://www.52hrtt.com"
         },
         {
-          "title": "黄仁勋就AI芯片客户审查接受问询，称未向转运客户出售受限芯片",
-          "source": "腾讯新闻",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UampfckV2WWNLUUJ3cElpdUV0QjQ0X2wyZVJ6TkE1Y1A5dzVIWllhdTd0SUk5Vi13Z1RBN0lHdjBhRUhOWDM2MHJBMzh4QkdfYld4ZVZR?oc=5",
-          "source_url": "https://news.qq.com"
-        },
-        {
           "title": "情暖福利院反洗钱护银龄——吉林银行辽源分行联合市人民银行共同守护养老金融安全-中国吉林网",
           "source": "第一新闻",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UM3ZSbDZwRndBekxDU0c1Y3YyV1dEazR2cEJCLWY3RWxUdmU1aGphNUJUZ1A0Tmh5TV9ZamVLZE1ZeXZ3SmRXZG9SRVJRV2ZIM1ZiSDNjVHdTNVdUZVZlZUJqN2xYQQ?oc=5",
@@ -1300,27 +1469,33 @@
           "source_url": "https://www.mpaypass.com.cn"
         },
         {
-          "title": "新经济独角兽百强榜发布，DeepSeek、小红书、企查查等企业登顶",
-          "source": "新浪财经",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2lfQlo4R0plbHQ5bGJSNHR3R3REX1k2WV9wMWx4WHM3YTN0Ml8yUUtaeWgxb0FrOVV2WU51aUxTSE4wWG5hV1R5bWZobGlPUlRXcHNPMEpuMjRkOWV4MDZkQllfSHdjVlBqMC1fbnprQkNMZUNlc1ktYXhtcHpRT21KdzMtNUU?oc=5",
-          "source_url": "https://finance.sina.com.cn"
-        },
-        {
           "title": "移远通信中标：【终端北京】天翼电信终端北京公司2026年昆仑燃气物联网项目模组增补直接采购项目（移远模组）直接采购公示",
           "source": "Sohu",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mSGZXdWV0dmI2MnpSZkVWS3BvUzdGenYtcHNpRTZwQmc0R2oxbG9YU3hOVlVtblZlOG02RTd2a1R4QWNBR2w3ekwwbGdCRTRkMklScjZn?oc=5",
           "source_url": "https://www.sohu.com"
         },
         {
-          "title": "航发动力招标结果：炉类设备中标公告",
+          "title": "特锐德中标：广东电网公司2026年35kV预制舱变电站专项招标中标公告",
           "source": "Sohu",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55V0JiVnhmbFBPYzV0VzgwcWxRaVlXQ2sybGh2S0VMajdzWGY3NnhCTUNqXzZYSGUtS0YyMFpuRkN6bGRmTXl3a2pfdjhiY2RYLTg1R0h3?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50ZTFhUE5OcVRZNmF0d0p3UTlYaUIyM3QtOGhMdDdpT00ydEMzMTd3OFFCdUVHakJodGlGaWRCeHFfbFhxbHYzZ2JTcWROMVRna1dEZ2Jn?oc=5",
           "source_url": "https://www.sohu.com"
         },
         {
-          "title": "中航西飞招标结果：数据存储(档案管理系统)中标公告",
+          "title": "海康威视中标：晋能控股煤业集团有限公司工业视频监管平台升级中标结果公示",
           "source": "Sohu",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ReGcyRVdULUM2cDFPejBEQTE5Y3A4X0txcFBwR0pVMHBfODF0dzVDTzhOQXBudmt3eWhkY2hEZU9RdmtqUzloRXBkRkwtRDVmX0dkMEp3?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JRXF6YWg3Y19TZG93bkVDc0tOeFpyczRkVGNhWnJZdjdkb0JFLWEzcVdRd1RCdDBLT1A4bTRvNGJyTnhWbko2T21jcDc4SUJYcVBHN2FfQQ?oc=5",
+          "source_url": "https://roll.sohu.com"
+        },
+        {
+          "title": "中信证券中标：广州城建2026公司债额度申报及发行主承销商招标结果公告",
+          "source": "Sohu",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSOTVrWUtmdmZJa2R6UFVPenVob0NjSHF3VFVuUEd6a2NzYmc3TUtRLWxjcVZJMUF2YlN0M01YLWRELWxrSnNadDFMVXZocnNoODdTd1Z3?oc=5",
+          "source_url": "https://www.sohu.com"
+        },
+        {
+          "title": "华海清科中标：某实验室晶圆研磨机中标公告",
+          "source": "Sohu",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OSmxoUWc0VWduQnBpalpZOTdSYnlkeUJJS1AwNjRMT3BpVUdpb3hmRk1YVE9fQVNWNk01VVFKYmZVUGJmYnBselR6c1BIdnAxeWtFekxR?oc=5",
           "source_url": "https://www.sohu.com"
         }
       ]
@@ -1330,15 +1505,15 @@
       "label": "12月2日",
       "weekday": "周三",
       "counts": {
-        "all": 6,
+        "all": 5,
         "competitor": 1,
-        "demand": 3,
+        "demand": 2,
         "opportunity": 2
       },
-      "headline": "12月2日新增以合规与尽调需求为主，适合强化企查查 Web 监控台与 APP 订阅提醒",
+      "headline": "12月2日新增以商机/事件信号为主，适合转成企查查 APP 商机提醒与 Web 线索筛选",
       "quick_points": [
         "当日新增 1 条竞品 / 对标产品动作。",
-        "当日新增 3 条客户需求与政策信号。",
+        "当日新增 2 条客户需求与政策信号。",
         "当日新增 2 条可直接转成产品模块的事件机会。"
       ],
       "sections": [
@@ -1403,29 +1578,6 @@
               ]
             },
             {
-              "title": "国元证券年内屡收罚单，投行、经纪、反洗钱均被点名，合规防线为何频频亮灯？",
-              "source": "Jiemian.com",
-              "source_url": "https://www.jiemian.com",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GN2ktNHFXOXYxNkZOQ1I4aldzdllGdkZYZnNnTENZQTRMNnN0Wk1LOWlReklraXJVWVpHZFFvYlNMMW9EdExYM1FzY0lEU1VvMXhXTkdPdVU?oc=5",
-              "published_at": "2026-12-02T14:15:34+08:00",
-              "published_label": "12-02 14:15",
-              "product_takeaway": "建议把合规场景做成企查查 Web 标准方案，并让 APP 承接订阅提醒和跟进动作。",
-              "app_change": "在 APP 端强化企业风险订阅、异常变更提醒和一键保存尽调结论，满足移动场景下的持续跟进。",
-              "web_change": "在 Web 端形成标准化尽调台，支持受益所有人穿透、处罚诉讼时间线、监控留痕和批量核验。",
-              "app_module": "APP 风险订阅与提醒",
-              "web_module": "Web 合规尽调监控台",
-              "app_data_points": [
-                "受益所有人链路",
-                "异常经营记录",
-                "处罚诉讼摘要"
-              ],
-              "web_data_points": [
-                "受益所有人穿透",
-                "处罚诉讼时间线",
-                "关联风险主体"
-              ]
-            },
-            {
               "title": "调查：支付系统成攻击目标，七成央行担忧 “停摆”",
               "source": "移动支付网",
               "source_url": "https://www.mpaypass.com.cn",
@@ -1457,29 +1609,6 @@
           "empty": "当天未抓取到高相关的产品机会信号。",
           "items": [
             {
-              "title": "天润科技(920564):取得中标通知书",
-              "source": "中财网",
-              "source_url": "https://www.cfi.net.cn",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YTkRYVXhjbXNXVkQxUjY5Y05BM29ubHowZkF4Y19BdTFjUVpxZEJqZklRYXA4elZUc2pqM0xUSU9fVnBlRDRPb29YT0hxMWoyUHV0YWxR?oc=5",
-              "published_at": "2026-12-02T20:32:55+08:00",
-              "published_label": "12-02 20:32",
-              "product_takeaway": "建议把企查查 APP 做成事件提醒入口，把 Web 做成筛选和批量跟进主阵地。",
-              "app_change": "APP 增加商机雷达流，按行业或区域推送中标、扩产、资质变化和项目启动等事件。",
-              "web_change": "Web 端强化事件筛选、批量导出和跟进名单管理，把商机发现从名单查询升级为事件流。",
-              "app_module": "APP 商机雷达",
-              "web_module": "Web 事件线索筛选台",
-              "app_data_points": [
-                "中标动态",
-                "资质变化",
-                "项目启动"
-              ],
-              "web_data_points": [
-                "招投标动态",
-                "中标企业清单",
-                "融资与扩产事件"
-              ]
-            },
-            {
               "title": "2026年11月全国物业招投标市场中标金额TOP10物企",
               "source": "同花顺财经",
               "source_url": "https://news.10jqka.com.cn",
@@ -1501,6 +1630,29 @@
                 "利益冲突提示",
                 "招投标记录"
               ]
+            },
+            {
+              "title": "鹏辉能源中标：电池11-26成交结果公告",
+              "source": "Sohu",
+              "source_url": "https://www.sohu.com",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mQ2w1dlY5LURQQ0ZBbkpCWVVJWEJTTFlTYWpKN3VRSzVzQWU5YnRfZld0cGt0Y1JsaUdYSlJrWkhLV3YzenowazVPWXUzNmFFYWxCMnZR?oc=5",
+              "published_at": "2026-12-02T13:48:09+08:00",
+              "published_label": "12-02 13:48",
+              "product_takeaway": "建议把企查查 APP 做成事件提醒入口，把 Web 做成筛选和批量跟进主阵地。",
+              "app_change": "APP 增加商机雷达流，按行业或区域推送中标、扩产、资质变化和项目启动等事件。",
+              "web_change": "Web 端强化事件筛选、批量导出和跟进名单管理，把商机发现从名单查询升级为事件流。",
+              "app_module": "APP 商机雷达",
+              "web_module": "Web 事件线索筛选台",
+              "app_data_points": [
+                "中标动态",
+                "资质变化",
+                "项目启动"
+              ],
+              "web_data_points": [
+                "招投标动态",
+                "中标企业清单",
+                "融资与扩产事件"
+              ]
             }
           ]
         }
@@ -1513,22 +1665,10 @@
           "source_url": "https://fr.tradingview.com"
         },
         {
-          "title": "国元证券年内屡收罚单，投行、经纪、反洗钱均被点名，合规防线为何频频亮灯？",
-          "source": "Jiemian.com",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GN2ktNHFXOXYxNkZOQ1I4aldzdllGdkZYZnNnTENZQTRMNnN0Wk1LOWlReklraXJVWVpHZFFvYlNMMW9EdExYM1FzY0lEU1VvMXhXTkdPdVU?oc=5",
-          "source_url": "https://www.jiemian.com"
-        },
-        {
           "title": "调查：支付系统成攻击目标，七成央行担忧 “停摆”",
           "source": "移动支付网",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1aXB6TXIycWVycF9UVEVtaU9lbklqc19jSnVTM3pybm5wb1JHTThCVzB2R3RHdXJ6TVZjYWtQTTRnQmdmYWlxQ2tRQXRCZ1luOXQzcm1QQTBOblRmcXRqUnpWVQ?oc=5",
           "source_url": "https://www.mpaypass.com.cn"
-        },
-        {
-          "title": "天润科技(920564):取得中标通知书",
-          "source": "中财网",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YTkRYVXhjbXNXVkQxUjY5Y05BM29ubHowZkF4Y19BdTFjUVpxZEJqZklRYXA4elZUc2pqM0xUSU9fVnBlRDRPb29YT0hxMWoyUHV0YWxR?oc=5",
-          "source_url": "https://www.cfi.net.cn"
         },
         {
           "title": "2026年11月全国物业招投标市场中标金额TOP10物企",
@@ -1541,6 +1681,12 @@
           "source": "证券之星",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RN3VHZVJJRmlKWThoVDdxa05VVURmQTlnUWFZc3A0LTJ4aTltUGpqaXMwcVR5cERFZmI5U3c5UlBKQU85bE9jdzdFN2lBY3lKbzZLUVhlaXhoZmZxVDI0cUZscGk?oc=5",
           "source_url": "https://finance.stockstar.com"
+        },
+        {
+          "title": "鹏辉能源中标：电池11-26成交结果公告",
+          "source": "Sohu",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mQ2w1dlY5LURQQ0ZBbkpCWVVJWEJTTFlTYWpKN3VRSzVzQWU5YnRfZld0cGt0Y1JsaUdYSlJrWkhLV3YzenowazVPWXUzNmFFYWxCMnZR?oc=5",
+          "source_url": "https://www.sohu.com"
         }
       ]
     },
@@ -1549,15 +1695,15 @@
       "label": "12月1日",
       "weekday": "周二",
       "counts": {
-        "all": 10,
+        "all": 8,
         "competitor": 0,
         "demand": 4,
-        "opportunity": 6
+        "opportunity": 4
       },
       "headline": "12月1日新增以商机/事件信号为主，适合转成企查查 APP 商机提醒与 Web 线索筛选",
       "quick_points": [
         "当日新增 4 条客户需求与政策信号。",
-        "当日新增 6 条可直接转成产品模块的事件机会。"
+        "当日新增 4 条可直接转成产品模块的事件机会。"
       ],
       "sections": [
         {
@@ -1674,29 +1820,6 @@
           "empty": "当天未抓取到高相关的产品机会信号。",
           "items": [
             {
-              "title": "威胜信息(688100):2026年11月中标合同情况的自愿性披露公告",
-              "source": "中财网",
-              "source_url": "https://www.cfi.net.cn",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jajd0Y093TXZlVXItc0lGc25odWdyZnkyc1ZBLXVZZ1hjWmNNdzZGaW1kMDVRZmdHUkk5c2NFWVg0NVZNdlZUQ0Z2UGJLSmpmX0w2UjhR?oc=5",
-              "published_at": "2026-12-01T19:06:55+08:00",
-              "published_label": "12-01 19:06",
-              "product_takeaway": "建议把企查查 APP 做成事件提醒入口，把 Web 做成筛选和批量跟进主阵地。",
-              "app_change": "APP 增加商机雷达流，按行业或区域推送中标、扩产、资质变化和项目启动等事件。",
-              "web_change": "Web 端强化事件筛选、批量导出和跟进名单管理，把商机发现从名单查询升级为事件流。",
-              "app_module": "APP 商机雷达",
-              "web_module": "Web 事件线索筛选台",
-              "app_data_points": [
-                "中标动态",
-                "资质变化",
-                "项目启动"
-              ],
-              "web_data_points": [
-                "招投标动态",
-                "中标企业清单",
-                "融资与扩产事件"
-              ]
-            },
-            {
               "title": "数据中心建设带动工程需求 基明集团获6200万令吉合约",
               "source": "KLSE Screener",
               "source_url": "https://www.klsescreener.com",
@@ -1743,26 +1866,49 @@
               ]
             },
             {
-              "title": "国电南瑞中标：新能源公司下属12家公司国电南瑞科技品牌2027-2029年功率预测系统维护服务采购单一来源结果公告",
-              "source": "Sohu",
-              "source_url": "https://www.sohu.com",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81UzJCRXRvWFhoaGRoQTY0V3l1Mk04TE4tUzl1ZHR3bVBhQzNOS2l2YU80ZUJHWFdTVzEyRmxBaEFtamtQSXJGU21VQzE0Sm1FcEIzTWNR?oc=5",
-              "published_at": "2026-12-01T13:40:06+08:00",
-              "published_label": "12-01 13:40",
-              "product_takeaway": "建议把采购风控放在 Web 端形成完整工作台，APP 侧承接高频预警。",
-              "app_change": "APP 首页增加供应商预警卡片，突出异常中标、处罚、关系冲突和上下游变化提醒。",
-              "web_change": "在 Web 端新增采购风控台，支持供应商准入、利益冲突排查、关系图谱和批量核验。",
-              "app_module": "APP 供应商预警卡",
-              "web_module": "Web 采购风控台",
+              "title": "多空辩论更新：围海股份中标2.47亿元住宅项目，主业收缩与订单转化分歧",
+              "source": "证券之星",
+              "source_url": "https://stock.stockstar.com",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GOUlib19CNGlZY3U4YU84LVYtM3liSTVjQWpXUXh0N05oVHhKOWcyRDVVRUZUbklRd0dHdDNJZUY3Z3pkSFdaSF9WNDdYbk9Pa3EzTDAxSUhrWU1mMDFxMWV3?oc=5",
+              "published_at": "2026-12-01T09:43:36+08:00",
+              "published_label": "12-01 09:43",
+              "product_takeaway": "建议把企查查 APP 做成事件提醒入口，把 Web 做成筛选和批量跟进主阵地。",
+              "app_change": "APP 增加商机雷达流，按行业或区域推送中标、扩产、资质变化和项目启动等事件。",
+              "web_change": "Web 端强化事件筛选、批量导出和跟进名单管理，把商机发现从名单查询升级为事件流。",
+              "app_module": "APP 商机雷达",
+              "web_module": "Web 事件线索筛选台",
               "app_data_points": [
-                "异常中标提醒",
-                "供应商处罚摘要",
-                "关系冲突提示"
+                "中标动态",
+                "资质变化",
+                "项目启动"
               ],
               "web_data_points": [
-                "供应商关系网络",
-                "利益冲突提示",
-                "招投标记录"
+                "招投标动态",
+                "中标企业清单",
+                "融资与扩产事件"
+              ]
+            },
+            {
+              "title": "GlobalTopnet中标航空安全技术院飞行数据分析软件运营建设项目- 阿视亚经济",
+              "source": "아시아경제",
+              "source_url": "https://www.asiae.co.kr",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xMmhYdGhzUlVjcGJsSWV0UVZfcktmc19NWFpGaTBFdG5RaGdNZGZMQ2hxZGVxZW44cVNqVllZSUozcGxOUXl2NTVWd3VFYWNxZ25NNWY0X2FWQm0wRHlOZi1idTA?oc=5",
+              "published_at": "2026-12-01T07:59:38+08:00",
+              "published_label": "12-01 07:59",
+              "product_takeaway": "建议把企查查 APP 做成事件提醒入口，把 Web 做成筛选和批量跟进主阵地。",
+              "app_change": "APP 增加商机雷达流，按行业或区域推送中标、扩产、资质变化和项目启动等事件。",
+              "web_change": "Web 端强化事件筛选、批量导出和跟进名单管理，把商机发现从名单查询升级为事件流。",
+              "app_module": "APP 商机雷达",
+              "web_module": "Web 事件线索筛选台",
+              "app_data_points": [
+                "中标动态",
+                "资质变化",
+                "项目启动"
+              ],
+              "web_data_points": [
+                "招投标动态",
+                "中标企业清单",
+                "融资与扩产事件"
               ]
             }
           ]
@@ -1794,12 +1940,6 @@
           "source_url": "https://www.vietnam.vn"
         },
         {
-          "title": "威胜信息(688100):2026年11月中标合同情况的自愿性披露公告",
-          "source": "中财网",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jajd0Y093TXZlVXItc0lGc25odWdyZnkyc1ZBLXVZZ1hjWmNNdzZGaW1kMDVRZmdHUkk5c2NFWVg0NVZNdlZUQ0Z2UGJLSmpmX0w2UjhR?oc=5",
-          "source_url": "https://www.cfi.net.cn"
-        },
-        {
           "title": "数据中心建设带动工程需求 基明集团获6200万令吉合约",
           "source": "KLSE Screener",
           "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPT2lqeHFURVlSdXF2TjZjQ3VjSHlwV1BSZFhrN3hTSk1sUXppZ1pJSkY1TDZNYUg2MzMyMGwtTHFIWEltNkVZYkhmMHpTQ3lIUUMyN3Q5Z3dDSVNnM3d5dEF1bjZ6TFFwZkpZZE14b0V4dGxqLUo4OHZ6UVFuZWZmSEtKX2cyQ2xnN2YxQ1ppNUhoN1hhd0hkNXp3U3JrVVJkRUNVeWdoVjhTQk5fWkhlV3VrS3BjNk82U0V5VjFIZEJHUG9jSGJ3WEt0bGtPdjdXSG1GbVpJQXI2WTlzay1PSDQyMFJ2eUdJRlVyNHhLNXBlcGlZcDBEdUw1YV91TWRoLWV6Z2lCd29lTGJkMzZvQi00OHkyZktUZG9nM0pkbTNqSW84QkxRLXE2Y09NMEZIOE9MYm82bHN5THJrRnZLZDVPUHhfU1owS2s0V2R1aUhjVFREOUd1SUlqN3lyNVBmbVBXeDVGMkVLblhlQWc?oc=5",
@@ -1812,10 +1952,16 @@
           "source_url": "https://wap.stockstar.com"
         },
         {
-          "title": "国电南瑞中标：新能源公司下属12家公司国电南瑞科技品牌2027-2029年功率预测系统维护服务采购单一来源结果公告",
-          "source": "Sohu",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81UzJCRXRvWFhoaGRoQTY0V3l1Mk04TE4tUzl1ZHR3bVBhQzNOS2l2YU80ZUJHWFdTVzEyRmxBaEFtamtQSXJGU21VQzE0Sm1FcEIzTWNR?oc=5",
-          "source_url": "https://www.sohu.com"
+          "title": "多空辩论更新：围海股份中标2.47亿元住宅项目，主业收缩与订单转化分歧",
+          "source": "证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GOUlib19CNGlZY3U4YU84LVYtM3liSTVjQWpXUXh0N05oVHhKOWcyRDVVRUZUbklRd0dHdDNJZUY3Z3pkSFdaSF9WNDdYbk9Pa3EzTDAxSUhrWU1mMDFxMWV3?oc=5",
+          "source_url": "https://stock.stockstar.com"
+        },
+        {
+          "title": "GlobalTopnet中标航空安全技术院飞行数据分析软件运营建设项目- 阿视亚经济",
+          "source": "아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xMmhYdGhzUlVjcGJsSWV0UVZfcktmc19NWFpGaTBFdG5RaGdNZGZMQ2hxZGVxZW44cVNqVllZSUozcGxOUXl2NTVWd3VFYWNxZ25NNWY0X2FWQm0wRHlOZi1idTA?oc=5",
+          "source_url": "https://www.asiae.co.kr"
         }
       ]
     },
@@ -1824,14 +1970,14 @@
       "label": "11月30日",
       "weekday": "周一",
       "counts": {
-        "all": 1,
+        "all": 2,
         "competitor": 0,
         "demand": 0,
-        "opportunity": 1
+        "opportunity": 2
       },
       "headline": "11月30日新增以商机/事件信号为主，适合转成企查查 APP 商机提醒与 Web 线索筛选",
       "quick_points": [
-        "当日新增 1 条可直接转成产品模块的事件机会。"
+        "当日新增 2 条可直接转成产品模块的事件机会。"
       ],
       "sections": [
         {
@@ -1854,6 +2000,29 @@
           "description": "聚焦招投标、项目、中标和供应链事件，判断能否沉淀成企查查的新入口或新模块。",
           "empty": "当天未抓取到高相关的产品机会信号。",
           "items": [
+            {
+              "title": "湖北银行对公信贷智能体化报告平台建设项目中标候选人公示",
+              "source": "移动支付网",
+              "source_url": "https://www.mpaypass.com.cn",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xX3U3LVd5enU4cTBnZHVHeXBjLUJ1b09GYXVmWHN3MmFneVdFU2ZqUFBwQjdFYy1aTW84clRHN19MeG9TZ0Exb2J3QTFYcUNYdVh4UVRabF8xdUdTVGM2R0puaw?oc=5",
+              "published_at": "2026-11-30T09:48:19+08:00",
+              "published_label": "11-30 09:48",
+              "product_takeaway": "建议把企查查 APP 做成事件提醒入口，把 Web 做成筛选和批量跟进主阵地。",
+              "app_change": "APP 增加商机雷达流，按行业或区域推送中标、扩产、资质变化和项目启动等事件。",
+              "web_change": "Web 端强化事件筛选、批量导出和跟进名单管理，把商机发现从名单查询升级为事件流。",
+              "app_module": "APP 商机雷达",
+              "web_module": "Web 事件线索筛选台",
+              "app_data_points": [
+                "中标动态",
+                "资质变化",
+                "项目启动"
+              ],
+              "web_data_points": [
+                "招投标动态",
+                "中标企业清单",
+                "融资与扩产事件"
+              ]
+            },
             {
               "title": "兴业银行2026年托管运营管理三期AI赋能采购项目的结果公告",
               "source": "移动支付网",
@@ -1881,6 +2050,12 @@
         }
       ],
       "citations": [
+        {
+          "title": "湖北银行对公信贷智能体化报告平台建设项目中标候选人公示",
+          "source": "移动支付网",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xX3U3LVd5enU4cTBnZHVHeXBjLUJ1b09GYXVmWHN3MmFneVdFU2ZqUFBwQjdFYy1aTW84clRHN19MeG9TZ0Exb2J3QTFYcUNYdVh4UVRabF8xdUdTVGM2R0puaw?oc=5",
+          "source_url": "https://www.mpaypass.com.cn"
+        },
         {
           "title": "兴业银行2026年托管运营管理三期AI赋能采购项目的结果公告",
           "source": "移动支付网",
@@ -1972,14 +2147,14 @@
       "label": "11月27日",
       "weekday": "周五",
       "counts": {
-        "all": 2,
+        "all": 3,
         "competitor": 0,
-        "demand": 1,
+        "demand": 2,
         "opportunity": 1
       },
-      "headline": "11月27日新增以商机/事件信号为主，适合转成企查查 APP 商机提醒与 Web 线索筛选",
+      "headline": "11月27日新增以合规与尽调需求为主，适合强化企查查 Web 监控台与 APP 订阅提醒",
       "quick_points": [
-        "当日新增 1 条客户需求与政策信号。",
+        "当日新增 2 条客户需求与政策信号。",
         "当日新增 1 条可直接转成产品模块的事件机会。"
       ],
       "sections": [
@@ -2001,6 +2176,29 @@
               "source": "Sohu",
               "source_url": "https://www.sohu.com",
               "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44VTBCb0JlY21UdERCRTU4YU43cS1yc1dJdnBGdC1hczZfOVlfUV9CbjdweGF0VWpYc2ZXaklidWRtQWFiZ25zaUFtd1J3QTRhZ3BvQUNn?oc=5",
+              "published_at": "2026-11-27T16:00:00+08:00",
+              "published_label": "11-27 16:00",
+              "product_takeaway": "建议把合规场景做成企查查 Web 标准方案，并让 APP 承接订阅提醒和跟进动作。",
+              "app_change": "在 APP 端强化企业风险订阅、异常变更提醒和一键保存尽调结论，满足移动场景下的持续跟进。",
+              "web_change": "在 Web 端形成标准化尽调台，支持受益所有人穿透、处罚诉讼时间线、监控留痕和批量核验。",
+              "app_module": "APP 风险订阅与提醒",
+              "web_module": "Web 合规尽调监控台",
+              "app_data_points": [
+                "受益所有人链路",
+                "异常经营记录",
+                "处罚诉讼摘要"
+              ],
+              "web_data_points": [
+                "受益所有人穿透",
+                "处罚诉讼时间线",
+                "关联风险主体"
+              ]
+            },
+            {
+              "title": "美国财政部遭黑客入侵，FinCEN下线部分系统",
+              "source": "Pasquale Pillitteri",
+              "source_url": "https://pasqualepillitteri.it",
+              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQXzRXX0NiandmTi01Nl9hZkh3VUQ5TV9zQm5PWW5rS2ROZnJqNWs5M0tfbU5rMzFYTHpzdnpfYUY3YW45MEtrV1haTm1qbEUxTzQtSldVTTVtem9wR25VWVI0MGttYnpKR08tTXBKeU1QRl9GcERQVE9DX1B2alJhZEZfVjBWZUhYbzBKQlozcmJMaDFaanpiWXREeE9wcUha?oc=5",
               "published_at": "2026-11-27T16:00:00+08:00",
               "published_label": "11-27 16:00",
               "product_takeaway": "建议把合规场景做成企查查 Web 标准方案，并让 APP 承接订阅提醒和跟进动作。",
@@ -2059,6 +2257,12 @@
           "source": "Sohu",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44VTBCb0JlY21UdERCRTU4YU43cS1yc1dJdnBGdC1hczZfOVlfUV9CbjdweGF0VWpYc2ZXaklidWRtQWFiZ25zaUFtd1J3QTRhZ3BvQUNn?oc=5",
           "source_url": "https://www.sohu.com"
+        },
+        {
+          "title": "美国财政部遭黑客入侵，FinCEN下线部分系统",
+          "source": "Pasquale Pillitteri",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQXzRXX0NiandmTi01Nl9hZkh3VUQ5TV9zQm5PWW5rS2ROZnJqNWs5M0tfbU5rMzFYTHpzdnpfYUY3YW45MEtrV1haTm1qbEUxTzQtSldVTTVtem9wR25VWVI0MGttYnpKR08tTXBKeU1QRl9GcERQVE9DX1B2alJhZEZfVjBWZUhYbzBKQlozcmJMaDFaanpiWXREeE9wcUha?oc=5",
+          "source_url": "https://pasqualepillitteri.it"
         },
         {
           "title": "软通动力中标：中国能建江苏院地市级碳达峰碳中和数据监测分析管理系统勘察设计劳务合作软件开发服务公开询比采购",
@@ -2306,76 +2510,6 @@
         }
       ],
       "citations": []
-    },
-    {
-      "date": "2026-11-23",
-      "label": "11月23日",
-      "weekday": "周一",
-      "counts": {
-        "all": 1,
-        "competitor": 1,
-        "demand": 0,
-        "opportunity": 0
-      },
-      "headline": "11月23日新增以竞品动作和产品信号为主，适合跟进企查查 APP / Web 的 AI 能力升级",
-      "quick_points": [
-        "当日新增 1 条竞品 / 对标产品动作。"
-      ],
-      "sections": [
-        {
-          "key": "competitor",
-          "title": "竞品与对标产品动作",
-          "description": "聚焦竞品近期释放的产品动作，以及对企查查 APP / Web 的直接启发。",
-          "empty": "当天未抓取到高相关的竞品或对标产品动作。",
-          "items": [
-            {
-              "title": "Wind发布2026年度ESG最佳实践百强系列榜单，统一股份绿色发展成果再获肯定",
-              "source": "新浪财经",
-              "source_url": "https://finance.sina.com.cn",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IM1hENDNMVGI4T3VmYTd6VThCQURrMnd2dlZqaC1VdHBIeEgwei1Sc1U2VWM0d0xUaXBPeW5VdVA2eDl4TlMxRmpqajM0ZTFEZGxBOVRNYnVpRG9JLWYyVVRPVG1MQ1FjZmNvY3haTUVrb1VRVWxVTA?oc=5",
-              "published_at": "2026-11-23T18:00:00+08:00",
-              "published_label": "11-23 18:00",
-              "product_takeaway": "建议把 AI 摘要、来源引用和结构化导出变成企查查 APP / Web 的默认能力。",
-              "app_change": "在企业详情页增加常驻 AI 助手入口，支持一键生成风险摘要、控制权结论和追问卡片。",
-              "web_change": "把 Web 查询页升级为多标签工作台，突出来源引用、结构化输出、批量对比和协作批注。",
-              "app_module": "APP 智能尽调助手",
-              "web_module": "Web AI 尽调工作台",
-              "app_data_points": [
-                "企业基础档案",
-                "风险摘要",
-                "控制权结构"
-              ],
-              "web_data_points": [
-                "来源引用链",
-                "结构化字段导出",
-                "批量企业对比"
-              ]
-            }
-          ]
-        },
-        {
-          "key": "demand",
-          "title": "客户需求与政策信号",
-          "description": "聚焦合规、尽调和监管要求，判断哪些能力更值得优先投入。",
-          "empty": "当天未抓取到高相关的客户需求或政策信号。",
-          "items": []
-        },
-        {
-          "key": "opportunity",
-          "title": "事件机会与可新增模块",
-          "description": "聚焦招投标、项目、中标和供应链事件，判断能否沉淀成企查查的新入口或新模块。",
-          "empty": "当天未抓取到高相关的产品机会信号。",
-          "items": []
-        }
-      ],
-      "citations": [
-        {
-          "title": "Wind发布2026年度ESG最佳实践百强系列榜单，统一股份绿色发展成果再获肯定",
-          "source": "新浪财经",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IM1hENDNMVGI4T3VmYTd6VThCQURrMnd2dlZqaC1VdHBIeEgwei1Sc1U2VWM0d0xUaXBPeW5VdVA2eDl4TlMxRmpqajM0ZTFEZGxBOVRNYnVpRG9JLWYyVVRPVG1MQ1FjZmNvY3haTUVrb1VRVWxVTA?oc=5",
-          "source_url": "https://finance.sina.com.cn"
-        }
-      ]
     }
   ]
 }
